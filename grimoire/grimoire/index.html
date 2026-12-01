@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>grimoire</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230b0a10'/><text x='5' y='22' font-family='monospace' font-size='16' font-weight='bold' fill='%23a78bfa'>&gt;_</text></svg>">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Abrir menu">☰</button>
+    <a href="#/" class="logo"><span class="logo-prompt">&gt;_</span> grimoire</a>
+    <button class="search-trigger" id="searchTrigger">
+      <span class="dim">⌕</span> <span>buscar na documentação…</span>
+      <kbd>Ctrl</kbd><kbd>K</kbd>
+    </button>
+    <div class="accent-picker" id="accentPicker" title="Cor de destaque"></div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main" id="main">
+      <div class="boot">carregando docs<span class="cursor">█</span></div>
+    </main>
+    <nav class="toc" id="toc"></nav>
+  </div>
+
+  <div class="palette-backdrop" id="palette" hidden>
+    <div class="palette" role="dialog" aria-label="Busca">
+      <div class="palette-input">
+        <span class="acc">❯</span>
+        <input id="paletteInput" type="text" placeholder="groupby, f-string, merge…" autocomplete="off" spellcheck="false">
+        <kbd>esc</kbd>
+      </div>
+      <ul class="palette-results" id="paletteResults"></ul>
+      <div class="palette-foot dim"><span><kbd>↑</kbd><kbd>↓</kbd> navegar</span><span><kbd>enter</kbd> abrir</span><span><kbd>esc</kbd> fechar</span></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="assets/markdown.js"></script>
+  <script src="assets/highlight.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

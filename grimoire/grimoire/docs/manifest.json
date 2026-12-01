@@ -1,0 +1,146 @@
+{
+  "title": "grimoire",
+  "subtitle": "my book of code spells · Python & pandas, do jeito que eu uso no trabalho",
+  "groups": [
+    {
+      "id": "python",
+      "title": "Python",
+      "badge": "py",
+      "pages": [
+        {
+          "id": "basico",
+          "title": "Básico da linguagem",
+          "desc": "Tipos, variáveis, operadores, verdadeiro/falso e None.",
+          "tags": "tipos int float bool none operadores"
+        },
+        {
+          "id": "strings",
+          "title": "Strings e f-strings",
+          "desc": "Métodos de texto, fatiamento e formatação de números e moeda em reais.",
+          "tags": "texto format moeda real brl"
+        },
+        {
+          "id": "colecoes",
+          "title": "Listas, dicts e sets",
+          "desc": "list, tuple, dict, set e comprehensions.",
+          "tags": "lista dicionario conjunto comprehension"
+        },
+        {
+          "id": "controle",
+          "title": "Controle de fluxo",
+          "desc": "if, for, while, enumerate, zip e match/case.",
+          "tags": "loop laço condicional"
+        },
+        {
+          "id": "funcoes",
+          "title": "Funções",
+          "desc": "Parâmetros, *args/**kwargs, type hints, lambda e armadilhas.",
+          "tags": "def args kwargs lambda type hints"
+        },
+        {
+          "id": "arquivos",
+          "title": "Arquivos, pathlib, CSV e JSON",
+          "desc": "Ler e escrever arquivos sem dor de cabeça com encoding.",
+          "tags": "path open csv json encoding"
+        },
+        {
+          "id": "erros",
+          "title": "Erros e logging",
+          "desc": "try/except, raise, exceções próprias e logs.",
+          "tags": "exception excecao log"
+        },
+        {
+          "id": "datas",
+          "title": "Datas e horas",
+          "desc": "datetime, timedelta, formatação no padrão brasileiro e fuso.",
+          "tags": "datetime strftime strptime fuso"
+        },
+        {
+          "id": "decimal",
+          "title": "Dinheiro com Decimal",
+          "desc": "Por que float erra centavos e como arredondar preço do jeito certo.",
+          "tags": "preco dinheiro arredondar round centavos"
+        },
+        {
+          "id": "ambiente",
+          "title": "venv, pip e projeto",
+          "desc": "Ambiente virtual, requirements.txt e estrutura de projeto.",
+          "tags": "venv pip requirements instalar pacote"
+        }
+      ]
+    },
+    {
+      "id": "pandas",
+      "title": "pandas",
+      "badge": "pd",
+      "pages": [
+        {
+          "id": "basico",
+          "title": "Series e DataFrame",
+          "desc": "Criar, inspecionar e entender a estrutura de um DataFrame.",
+          "tags": "dataframe series head info describe"
+        },
+        {
+          "id": "leitura",
+          "title": "Ler e salvar dados",
+          "desc": "CSV brasileiro, Excel e SQL Server (pyodbc), e exportar de volta.",
+          "tags": "read_csv read_excel read_sql to_excel sql server odbc"
+        },
+        {
+          "id": "selecao",
+          "title": "Selecionar e filtrar",
+          "desc": "Colunas, loc, iloc, filtros booleanos, isin e query.",
+          "tags": "loc iloc filtro query isin"
+        },
+        {
+          "id": "limpeza",
+          "title": "Limpeza de dados",
+          "desc": "Valores faltantes, tipos, textos, duplicados e renomear.",
+          "tags": "na nan fillna dropna astype str duplicados"
+        },
+        {
+          "id": "colunas",
+          "title": "Criar e transformar colunas",
+          "desc": "assign, np.where, map, cut e quando (não) usar apply.",
+          "tags": "assign where apply map cut nova coluna"
+        },
+        {
+          "id": "groupby",
+          "title": "Agrupar e agregar",
+          "desc": "groupby, agg nomeado, transform e value_counts.",
+          "tags": "groupby agg soma media contagem"
+        },
+        {
+          "id": "juntar",
+          "title": "merge e concat",
+          "desc": "Juntar tabelas como PROCV, conferir chaves e empilhar.",
+          "tags": "merge join concat procv vlookup"
+        },
+        {
+          "id": "pivot",
+          "title": "Tabela dinâmica e reshape",
+          "desc": "pivot_table, melt e crosstab.",
+          "tags": "pivot tabela dinamica melt crosstab"
+        },
+        {
+          "id": "datas",
+          "title": "Datas no pandas",
+          "desc": "to_datetime, acessor .dt e resample por período.",
+          "tags": "to_datetime dt resample mes"
+        },
+        {
+          "id": "precificacao",
+          "title": "Receitas de precificação",
+          "desc": "Margem, markup, preço por marketplace e arredondamento para ,90.",
+          "tags": "preco margem markup marketplace comissao"
+        },
+        {
+          "id": "armadilhas",
+          "title": "Armadilhas comuns",
+          "desc": "SettingWithCopy, cópias, inplace, float e performance.",
+          "tags": "warning copy inplace performance erro"
+        }
+      ]
+    }
+  ]
+}
