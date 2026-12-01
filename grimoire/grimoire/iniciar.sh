@@ -1,5 +1,0 @@
-#!/usr/bin/env sh
-cd "$(dirname "$0")"
-echo ">_ grimoire rodando em http://localhost:8000  (Ctrl+C para parar)"
-( sleep 1; xdg-open http://localhost:8000 2>/dev/null || open http://localhost:8000 2>/dev/null ) &
-python3 -m http.server 8000
