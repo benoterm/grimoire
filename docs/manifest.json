@@ -141,6 +141,79 @@
           "tags": "warning copy inplace performance erro"
         }
       ]
+    },
+    {
+      "id": "sql",
+      "title": "SQL Server",
+      "badge": "sql",
+      "pages": [
+        {
+          "id": "select",
+          "title": "SELECT: o básico",
+          "desc": "Estrutura da consulta, ordem de execução, TOP, paginação e atalhos do SSMS.",
+          "tags": "select top distinct order by offset ssms tsql t-sql"
+        },
+        {
+          "id": "filtros",
+          "title": "WHERE e filtros",
+          "desc": "AND/OR, IN, BETWEEN, LIKE, NULL e EXISTS sem pegadinhas.",
+          "tags": "where like in between null exists not in filtro"
+        },
+        {
+          "id": "tipos",
+          "title": "Tipos e conversão",
+          "desc": "decimal x float, divisão inteira, CAST, CONVERT, TRY_CONVERT e datas em texto.",
+          "tags": "cast convert try_convert decimal varchar nvarchar tipo"
+        },
+        {
+          "id": "funcoes",
+          "title": "Funções de texto, número e NULL",
+          "desc": "LEFT, SUBSTRING, CONCAT, STRING_AGG, ISNULL, COALESCE, NULLIF e CASE.",
+          "tags": "string texto concat case iif isnull coalesce nullif string_agg"
+        },
+        {
+          "id": "datas",
+          "title": "Datas e horas",
+          "desc": "DATEADD, DATEDIFF, EOMONTH, filtros por período e formatos brasileiros.",
+          "tags": "getdate dateadd datediff eomonth data periodo convert 103"
+        },
+        {
+          "id": "joins",
+          "title": "JOINs",
+          "desc": "INNER, LEFT, anti-join, filtro no ON x WHERE e JOIN que multiplica linhas.",
+          "tags": "join inner left procv apply anti-join"
+        },
+        {
+          "id": "agrupar",
+          "title": "GROUP BY e agregações",
+          "desc": "COUNT, SUM, HAVING, agregação condicional, ROLLUP e PIVOT.",
+          "tags": "group by having sum count somase pivot rollup"
+        },
+        {
+          "id": "subqueries-cte",
+          "title": "Subqueries, CTE e temporárias",
+          "desc": "WITH, tabelas #temp, calendário recursivo e UNION/EXCEPT.",
+          "tags": "cte with subquery temp tabela temporaria union except"
+        },
+        {
+          "id": "janela",
+          "title": "Funções de janela",
+          "desc": "ROW_NUMBER, RANK, LAG, acumulado, top N por grupo e curva ABC.",
+          "tags": "over partition row_number rank lag lead acumulado janela window abc"
+        },
+        {
+          "id": "alterar",
+          "title": "INSERT, UPDATE, DELETE",
+          "desc": "Alterar dados com segurança: transação, UPDATE com JOIN, OUTPUT e TRY/CATCH.",
+          "tags": "insert update delete transacao commit rollback merge"
+        },
+        {
+          "id": "performance",
+          "title": "Performance",
+          "desc": "Índices, consultas SARGable, plano de execução, NOLOCK e checklist.",
+          "tags": "indice index lento plano execucao nolock sargable otimizar"
+        }
+      ]
     }
   ]
 }

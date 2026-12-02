@@ -30,9 +30,9 @@ const HL = (() => {
       ['id', /[A-Za-z_@#][\w@#$]*/y],
       ['op', /[+\-*/%=<>!]+/y],
     ],
-    kw: set('select from where and or not in is null as join inner left right full outer on group by order having top distinct insert into values update set delete create table view with case when then else end between like exists union all asc desc offset fetch next rows only'),
+    kw: set('select from where and or not in is null as join inner left right full outer cross apply on group by order having top percent ties distinct insert into values update set delete truncate drop alter create table view index procedure with case when then else end between like exists union all except intersect asc desc offset fetch next rows row only over partition range unbounded preceding following current declare begin tran transaction commit rollback try catch if while break return exec output pivot unpivot for within nolock rollup cube grouping sets option maxrecursion collate go use print'),
     co: set(''),
-    bi: set('count sum avg min max cast convert coalesce isnull getdate dateadd datediff year month day format round len upper lower trim'),
+    bi: set('count count_big sum avg min max cast convert try_cast try_convert coalesce isnull nullif iif choose getdate sysdatetime getutcdate dateadd datediff datepart datename datefromparts datetrunc eomonth year month day format round ceiling floor abs power sqrt len upper lower trim ltrim rtrim left right substring charindex replace replicate reverse concat concat_ws string_agg string_split row_number rank dense_rank ntile lag lead first_value last_value greatest least newid error_number error_message sp_helpindex'),
     ci: true,
   };
 
